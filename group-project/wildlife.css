@@ -1,0 +1,132 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.first-sec {
+    background-color: darkgreen;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+}
+
+.campaign {
+    text-align: center;
+    padding-top: 200px;
+    font-size: 30px;
+    color: white;
+}
+
+.saving {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.elephant {
+    display: flex;
+    margin-top: 50px;
+    text-align: center;
+}
+
+  /* .ele-text { 
+    padding: 3% 5%;
+    margin-top: 3%;
+    margin-left: -100%;
+    margin-bottom: 2%;
+    font-size: 25px; 
+     flex-basis: 50%;
+    background-color: darkgreen; 
+    border-radius: 20px;
+    box-sizing: border-box;
+    color: #f0f8ff;
+}  */
+
+.elephant img {
+    width: 30%;
+    margin: 0px 30px 40px 40px;
+}
+
+.rhino {
+    display: flex;
+    margin-top: 50px;
+    text-align: center;
+}
+
+/* .rhino-text {
+     padding: 3% 5%;
+    margin-top: 3%;
+    margin-left: 5%;
+    margin-bottom: 5%;
+    font-size: 25px; 
+     flex-basis: 50%;
+    background-color: darkgreen; 
+    border-radius: 20px;
+    box-sizing: border-box;
+    color: #f0f8ff;
+    
+} */
+
+.rhino img {
+    width: 30%;
+    margin: 0px 30px 40px 40px; 
+
+}
+
+.wolf {
+    display: flex;
+}
+
+.wolf img {
+    width: 30%;
+    margin: 0px 30px 40px 40px;
+
+}
+.gorilla {
+    display: flex;
+}
+
+.gorilla img {
+    width: 30%;
+    height: 30%;
+    margin: 50px 30px 40px 40px;
+}
+
+.pangolin {
+    display: flex;
+}
+
+.pangolin img {
+    width: 30%;
+    margin: 0px 30px 40px 40px;
+}
+
+/* .wolf-text {
+    padding: 3% 5%;
+    margin-top: 3%;
+    margin-left: 5%;
+    margin-bottom: 5%;
+    font-size: 25px; 
+    flex-basis: 50%;
+    background-color: darkgreen; 
+    border-radius: 20px;
+    box-sizing: border-box;
+    color: #f0f8ff; 
+} */
+
+.text {
+    padding: 3% 5%;
+    margin-top: 3%;
+    margin-left: 5%;
+    margin-bottom: 5%;
+    font-size: 25px; 
+    flex-basis: 50%;
+    background-color: darkgreen; 
+    border-radius: 20px;
+    box-sizing: border-box;
+    color: #f0f8ff; 
+    transition: 0.5s;
+}
+
+.text:hover {
+    box-shadow: 0 0 20px 0px rgba(1, 50, 19, 0.9);
+}

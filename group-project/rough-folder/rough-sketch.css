@@ -1,0 +1,170 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* This is my landing page styling*/
+.first-sec {
+ /* background-image: 
+  url('/first_image.jpg');*/
+  background-color: green;
+  background-repeat: no-repeat;
+  height: 1200px;
+  width: 1700px;
+  max-width: 1800px;
+  max-height: 1300px;
+  background-size: cover;
+}
+
+.campaign {
+  text-align: center;
+  color: white;
+  text-shadow: 8px 8px black;
+  padding-top: 350px;
+  font-size: 80px;
+  
+}
+
+.quote  {
+  text-align: center;
+  padding-top: 200px;
+  font-size: 30px;
+  color: white;
+  text-shadow: 3px 3px black;
+}
+
+#Our2 {
+  padding-top: 80px;
+  font-size: 40px;
+  color: green;
+}
+/* This Is My Hero-section styling */
+#header-div {
+  text-align: center;
+  padding: 15px 80px; 
+  margin-left: 370px;
+  font-size: 40px;
+  word-spacing: 10px;
+  text-shadow: 3px 3px darkgreen;
+}
+/* Elephant section styling*/
+#first-img {
+  margin-left: 110px;
+  width: 150%;
+  float: left;
+}
+
+#the {
+  text-align: center;
+  margin-top: 20px;
+  margin-left: 500px;
+  font-size: 80px;
+  text-shadow: 2px 2px darkgreen;
+}
+
+.Elephant {
+  text-align: center;
+  padding-top:10px;
+  padding-bottom: 10px;
+  margin-left: 500px;
+  font-size: 60px;
+  word-spacing: 20px;
+}
+/* Rhino section styling*/
+#second-img {
+  margin-left: 110px;
+  height: 300%;
+  width: 150%;
+  margin-top: 40px;
+}
+
+#these {
+  text-align: center;
+  padding-top: 7px;
+  padding-left: 20px;
+  margin-left: 500px;
+  font-size: 60px;
+  text-shadow: 4px 4px darkgreen;
+}
+
+#rhino {
+  text-align: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-left: 500px;
+  font-size: 60px;
+}
+/* Wolf section styling*/
+#third-img {
+  margin-left: 110px;
+  height: 300%;
+  width: 150%;
+}
+
+#those {
+  text-align: center;
+  padding-top: 10px;
+  padding-left: 20px;
+  margin-left: 500px;
+  font-size: 60px;
+  text-shadow: 4px 4px darkgreen;
+}
+
+#wolf {
+  text-align: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-left: 500px;
+  font-size: 80px;
+}
+/* Gorilla Section Styling*/
+#forth-img {
+  margin-left: 110px;
+  height: 300%;
+  width: 150%;
+}
+
+#that {
+  text-align: center;
+  padding-top: 10px;
+  padding-left: 20px;
+  margin-left: 500px;
+  font-size: 80px;
+  text-shadow: 4px 4px darkgreen;
+}
+
+#gorilla {
+  text-align: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-left: 500px;
+  font-size: 60px;
+}
+/* Pangolin Section Styling*/
+#fifth-img {
+  margin-left: 110px;
+  height: 300%;
+  width: 150%;
+}
+#thou {
+  text-align: center;
+  padding-top: 10px;
+  padding-left: 20px;
+  margin-left: 500px;
+  font-size: 80px;
+  text-shadow: 4px 4px darkgreen;
+}
+
+#pangolin {
+  text-align: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-left: 500px;
+  font-size: 60px;
+}
+
+#detail {
+  text-align: center;
+  font-size: 60px;
+  margin-left: 500px;
+}
